@@ -6,7 +6,7 @@ Tasks:
 - Object Detection
 
 # Monocular Depth Estimation
-
+https://huggingface.co/apple/coreml-depth-anything-small
 How can you estimate the distance from an object to the camera it was captured? 
 This is the question that the task of depth estimation tries to answer. It replicates the behavior a LiDar has where it creates a depth map by measuring the distance between the sensor and objects nearby with light pulses.
 A depth map from an image is a vector where each value is the estimated distance between the camera and the object that is in that pixel from the image.
