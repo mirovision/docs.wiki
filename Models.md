@@ -1,16 +1,13 @@
 Here we show info about models and how they work
 
 Tasks:
-- Monocular Depth Estimation
 - Image Segmentation
 - Object Detection
-
-# Monocular Depth Estimation
-https://huggingface.co/apple/coreml-depth-anything-small
-
-How can you estimate the distance from an object to the camera it was captured? 
-This is the question that the task of depth estimation tries to answer. It replicates the behavior a LiDar has where it creates a depth map by measuring the distance between the sensor and objects nearby with light pulses.
-A depth map from an image is a vector where each value is the estimated distance between the camera and the object that is in that pixel from the image.
+- Image Captioning
+- Zero-shot Image Classification
+- Optical Character Recognition
+- Document Layout Detection
+- ImageNet Classifier
 
 # Image Segmentation
 
@@ -26,4 +23,24 @@ https://huggingface.co/facebook/detr-resnet-50
 
 How can you identify a distinct semantic category in an image and know its location within it?
 
-Object detection is the task for this question, where in a vector of dictionaries, each dictionary is a different object, and it contains the name of that object and the position of that object in the image bounded by a square.
+Object detection is the task for this question. In a vector of dictionaries, each dictionary is a different object, and it contains the name of that object and its position in the image bounded by a square.
+
+# Image Captioning
+
+https://huggingface.co/Salesforce/blip-image-captioning-large
+
+# Zero-shot Image Classification
+
+https://huggingface.co/openai/clip-vit-base-patch32
+
+# Optical Character Recognition
+
+https://huggingface.co/microsoft/trocr-small-handwritten
+
+# ImageNet Classifier
+
+https://huggingface.co/google/vit-base-patch16-224
+
+# Document Layout Detection
+
+https://huggingface.co/Aryn/deformable-detr-DocLayNet
