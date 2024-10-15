@@ -1,7 +1,7 @@
 Here we show info about models and how they work
 
 Tasks:
-- Image Segmentation
+- Image Segmentation (DOWN)
 - Object Detection
 - Image Captioning
 - Zero-shot Image Classification
