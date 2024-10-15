@@ -4,7 +4,7 @@ Tasks:
 - Image Segmentation (DOWN)
 - Object Detection
 - Image Captioning
-- Zero-shot Image Classification
+- Zero-shot Image Classification (DOWN)
 - Optical Character Recognition
 - Document Layout Detection
 - ImageNet Classifier
